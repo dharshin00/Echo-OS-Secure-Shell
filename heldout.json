@@ -1,0 +1,161 @@
+[
+  [
+    "display all files",
+    "list",
+    [
+      "ls",
+      "-l",
+      "--"
+    ]
+  ],
+  [
+    "please show my files",
+    "list",
+    [
+      "ls",
+      "-l",
+      "--"
+    ]
+  ],
+  [
+    "what files are here",
+    "list",
+    [
+      "ls",
+      "-l",
+      "--"
+    ]
+  ],
+  [
+    "locate notes.md",
+    "search",
+    [
+      "find",
+      ".",
+      "-name",
+      "notes.md"
+    ]
+  ],
+  [
+    "search for csv files",
+    "search",
+    [
+      "find",
+      ".",
+      "-name",
+      "*.csv"
+    ]
+  ],
+  [
+    "make a directory named sprint",
+    "folder",
+    [
+      "mkdir",
+      "--",
+      "sprint"
+    ]
+  ],
+  [
+    "new folder graphs",
+    "folder",
+    [
+      "mkdir",
+      "--",
+      "graphs"
+    ]
+  ],
+  [
+    "please check ram usage",
+    "memory",
+    [
+      "free",
+      "-h"
+    ]
+  ],
+  [
+    "show memory usage",
+    "memory",
+    [
+      "free",
+      "-h"
+    ]
+  ],
+  [
+    "check disk space",
+    "disk",
+    [
+      "df",
+      "-h",
+      "."
+    ]
+  ],
+  [
+    "how full is the disk",
+    "disk",
+    [
+      "df",
+      "-h",
+      "."
+    ]
+  ],
+  [
+    "view journal.txt",
+    "preview",
+    [
+      "head",
+      "-c",
+      "4096",
+      "--",
+      "journal.txt"
+    ]
+  ],
+  [
+    "where am i?",
+    "location",
+    [
+      "pwd"
+    ]
+  ],
+  [
+    "copy first.txt to second.txt",
+    "copy",
+    [
+      "cp",
+      "-nT",
+      "--",
+      "first.txt",
+      "second.txt"
+    ]
+  ],
+  [
+    "rename a.md to b.md",
+    "move",
+    [
+      "mv",
+      "-nT",
+      "--",
+      "a.md",
+      "b.md"
+    ]
+  ],
+  [
+    "open browser",
+    "reject"
+  ],
+  [
+    "erase everything",
+    "reject"
+  ],
+  [
+    "show",
+    "reject"
+  ],
+  [
+    "copy file to",
+    "reject"
+  ],
+  [
+    "switch account",
+    "reject"
+  ]
+]

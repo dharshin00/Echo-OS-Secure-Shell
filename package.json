@@ -1,0 +1,23 @@
+{
+  "name": "echo-os",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js",
+    "evaluate": "node research.js",
+    "browser": "node browser.js",
+    "build": "esbuild ui.tsx --bundle --outfile=public/app.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.93.0",
+    "playwright": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

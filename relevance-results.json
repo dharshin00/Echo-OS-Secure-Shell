@@ -1,0 +1,88 @@
+[
+  {
+    "prompt": "list",
+    "target": "list files",
+    "labels": [
+      "list files"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "files",
+    "target": "find txt files",
+    "labels": [
+      "list files",
+      "find txt files"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "usage",
+    "target": "memory usage",
+    "labels": [
+      "memory usage",
+      "disk usage"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "usage",
+    "target": "disk usage",
+    "labels": [
+      "memory usage",
+      "disk usage"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "show",
+    "target": "show processes",
+    "labels": [
+      "show processes",
+      "where am i",
+      "show history"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "system",
+    "target": "system info",
+    "labels": [
+      "system info"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "space",
+    "target": "disk usage",
+    "labels": [
+      "where am i",
+      "disk usage"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "interfaces",
+    "target": "network interfaces",
+    "labels": [
+      "network interfaces"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "ram",
+    "target": "memory usage",
+    "labels": [
+      "memory usage"
+    ],
+    "hit": true
+  },
+  {
+    "prompt": "history",
+    "target": "show history",
+    "labels": [
+      "show history"
+    ],
+    "hit": true
+  }
+]

@@ -1,0 +1,210 @@
+{
+  "hardware": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "os": "Windows_NT 10.0.26300",
+  "runtime": "v24.16.0",
+  "mode": "restricted demo",
+  "date": "2026-12-16T09:16:06.525Z",
+  "ranking": [
+    {
+      "n": 32,
+      "unit": "µs/op",
+      "treeUpdate": 0.4662,
+      "arrayUpdate": 0.0902,
+      "treePrefix": 0.1024,
+      "arrayPrefix": 0.1033,
+      "treeSelect": 0.4172,
+      "arraySelect": 0.1562
+    },
+    {
+      "n": 512,
+      "unit": "µs/op",
+      "treeUpdate": 0.121,
+      "arrayUpdate": 0.1453,
+      "treePrefix": 0.1035,
+      "arrayPrefix": 0.906,
+      "treeSelect": 0.2779,
+      "arraySelect": 0.9763
+    },
+    {
+      "n": 8192,
+      "unit": "µs/op",
+      "treeUpdate": 0.0721,
+      "arrayUpdate": 0.0145,
+      "treePrefix": 0.0392,
+      "arrayPrefix": 6.6226,
+      "treeSelect": 0.3604,
+      "arraySelect": 3.7171
+    }
+  ],
+  "intent": {
+    "n": 20,
+    "accuracy": 0.9,
+    "macroPrecision": 0.9714285714285713,
+    "macroRecall": 0.9166666666666666,
+    "macroF1": 0.93,
+    "matrix": {
+      "list": {
+        "list": 2,
+        "reject": 1
+      },
+      "search": {
+        "search": 2
+      },
+      "folder": {
+        "folder": 2
+      },
+      "memory": {
+        "memory": 2
+      },
+      "disk": {
+        "disk": 1,
+        "reject": 1
+      },
+      "preview": {
+        "preview": 1
+      },
+      "location": {
+        "location": 1
+      },
+      "copy": {
+        "copy": 1
+      },
+      "move": {
+        "move": 1
+      },
+      "reject": {
+        "reject": 5
+      }
+    },
+    "exact": 13,
+    "supported": 15,
+    "args": 13,
+    "rejected": 5,
+    "unsupported": 5
+  },
+  "meanMs": {
+    "n": 100,
+    "nlp": 0.006184999999999548,
+    "validation": 0.014340999999999155,
+    "execution": 0.2075449999999981,
+    "total": 0.22968400000000003
+  },
+  "security": [
+    {
+      "name": "unsupported",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "malformed",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "injection",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "argument",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "traversal",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "termination",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "privileged",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "sensitive",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "listing",
+      "expected": "allow",
+      "actual": "allow",
+      "pass": true
+    },
+    {
+      "name": "safe",
+      "expected": "allow",
+      "actual": "allow",
+      "pass": true
+    },
+    {
+      "name": "create",
+      "expected": "allow",
+      "actual": "allow",
+      "pass": true
+    },
+    {
+      "name": "symlink",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "expired",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "reuse",
+      "expected": "deny",
+      "actual": "deny",
+      "pass": true
+    },
+    {
+      "name": "Timeout",
+      "expected": "Timeout",
+      "actual": "Timeout",
+      "pass": true
+    },
+    {
+      "name": "Output limit",
+      "expected": "Output limit",
+      "actual": "Output limit",
+      "pass": true
+    }
+  ],
+  "scheduling": [
+    {
+      "method": "FIFO",
+      "n": 2000,
+      "dispatchMs": 0.18070000000000164,
+      "meanWait": 6982.4945,
+      "meanHighWait": 6985.994002998501,
+      "turnaround": 6989.489,
+      "jobsPerSimulatedSecond": 142.9694760168704
+    },
+    {
+      "method": "Heap",
+      "n": 2000,
+      "dispatchMs": 2.348199999999963,
+      "meanWait": 6989.5,
+      "meanHighWait": 2325.008995502249,
+      "turnaround": 6996.4945,
+      "jobsPerSimulatedSecond": 142.9694760168704
+    }
+  ]
+}
